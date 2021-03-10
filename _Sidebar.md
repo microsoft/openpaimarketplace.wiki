@@ -1,15 +1,13 @@
-# Sidebar
-
-## Home
+### Home
 
 * [[Home]]
 
-## Project Management
+### Project Management
 
 * [[Release Process]]
 
-## Contributing
+### Contributing
 
 * [[Font style guide of webportal]]
 
-## Documentation
+### Documentation
